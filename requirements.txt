@@ -1,0 +1,14 @@
+# MCP framework
+mcp
+
+# Agent
+langgraph
+langchain-anthropic
+langchain-mcp-adapters
+
+# Data sources
+yfinance
+httpx
+
+# Utils
+python-dotenv
