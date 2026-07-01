@@ -1,10 +1,10 @@
 """
-MCP Server για crypto — χρησιμοποιεί CoinGecko public API (χωρίς API key).
+MCP Server for crypto — uses the CoinGecko public API (no API key required).
 
-Εκθέτει 3 tools στον agent:
-  - get_crypto_price    : τρέχουσα τιμή + 24h μεταβολή
-  - get_crypto_info     : market cap, volume, ATH, κλπ
-  - get_crypto_history  : ιστορικές τιμές για N ημέρες
+Exposes 3 tools to the agent:
+  - get_crypto_price   : current price + 24h change
+  - get_crypto_info    : market cap, volume, ATH, etc.
+  - get_crypto_history : historical prices for N days
 """
 
 import httpx
@@ -14,7 +14,7 @@ mcp = FastMCP("crypto-server")
 
 COINGECKO_BASE = "https://api.coingecko.com/api/v3"
 
-# Χρήσιμο mapping: σύμβολο → CoinGecko id
+# Symbol → CoinGecko id mapping
 SYMBOL_TO_ID = {
     "BTC":  "bitcoin",
     "ETH":  "ethereum",

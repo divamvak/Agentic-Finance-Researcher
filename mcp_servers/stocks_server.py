@@ -1,10 +1,10 @@
 """
-MCP Server για μετοχές — χρησιμοποιεί yfinance.
+MCP Server for stocks — uses yfinance.
 
-Εκθέτει 3 tools στον agent:
-  - get_stock_price     : τρέχουσα τιμή + ημερήσια μεταβολή
-  - get_stock_info      : θεμελιώδη μεγέθη (P/E, market cap, κλπ)
-  - get_price_history   : ιστορικές τιμές για διάστημα (1mo, 3mo, 1y, κλπ)
+Exposes 3 tools to the agent:
+  - get_stock_price   : current price + daily change
+  - get_stock_info    : fundamental data (P/E, market cap, etc.)
+  - get_price_history : historical prices for a given period (1mo, 3mo, 1y, etc.)
 """
 
 import yfinance as yf
